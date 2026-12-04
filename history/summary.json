@@ -103,19 +103,19 @@
     "url": "https://developer.bitwage.com",
     "icon": "https://icons.duckduckgo.com/ip3/developer.bitwage.com.ico",
     "slug": "bitwage-api-docs",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.57%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 1220,
-    "timeDay": 204,
-    "timeWeek": 218,
-    "timeMonth": 238,
+    "timeDay": 227,
+    "timeWeek": 225,
+    "timeMonth": 239,
     "timeYear": 610,
     "dailyMinutesDown": {
-      "2026-12-04": 0
+      "2026-12-04": 6
     }
   }
 ]
