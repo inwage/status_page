@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.31%",
-    "time": 991,
-    "timeDay": 1086,
-    "timeWeek": 821,
-    "timeMonth": 880,
-    "timeYear": 981,
+    "time": 992,
+    "timeDay": 1255,
+    "timeWeek": 925,
+    "timeMonth": 900,
+    "timeYear": 983,
     "dailyMinutesDown": {
       "2026-03-30": 945,
       "2026-03-29": 1440,
@@ -35,12 +35,11 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 215,
-    "timeDay": 396,
-    "timeWeek": 202,
-    "timeMonth": 182,
-    "timeYear": 200,
+    "timeDay": 162,
+    "timeWeek": 199,
+    "timeMonth": 181,
+    "timeYear": 199,
     "dailyMinutesDown": {
-      "2025-12-05": 30,
       "2025-12-23": 17,
       "2026-04-25": 19
     }
@@ -56,10 +55,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.97%",
-    "time": 982,
-    "timeDay": 452,
-    "timeWeek": 445,
-    "timeMonth": 523,
+    "time": 981,
+    "timeDay": 690,
+    "timeWeek": 509,
+    "timeMonth": 528,
     "timeYear": 956,
     "dailyMinutesDown": {
       "2026-03-30": 945,
@@ -83,9 +82,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.87%",
     "time": 175,
-    "timeDay": 209,
-    "timeWeek": 140,
-    "timeMonth": 161,
+    "timeDay": 285,
+    "timeWeek": 171,
+    "timeMonth": 168,
     "timeYear": 172,
     "dailyMinutesDown": {
       "2026-06-02": 93,
@@ -105,17 +104,15 @@
     "slug": "bitwage-api-docs",
     "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "99.57%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1220,
-    "timeDay": 227,
-    "timeWeek": 225,
-    "timeMonth": 239,
-    "timeYear": 610,
-    "dailyMinutesDown": {
-      "2026-12-04": 6
-    }
+    "time": 1203,
+    "timeDay": 203,
+    "timeWeek": 228,
+    "timeMonth": 236,
+    "timeYear": 609,
+    "dailyMinutesDown": {}
   }
 ]
