@@ -28,20 +28,21 @@
     "url": "https://support.bitwage.com",
     "icon": "https://icons.duckduckgo.com/ip3/support.bitwage.com.ico",
     "slug": "bitwage-support",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.99%",
     "time": 203,
-    "timeDay": 186,
-    "timeWeek": 154,
-    "timeMonth": 170,
-    "timeYear": 196,
+    "timeDay": 103,
+    "timeWeek": 142,
+    "timeMonth": 166,
+    "timeYear": 195,
     "dailyMinutesDown": {
       "2026-04-25": 19,
-      "2026-12-14": 16
+      "2026-12-14": 16,
+      "2026-12-23": 0
     }
   },
   {
